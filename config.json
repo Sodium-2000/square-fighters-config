@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "config_ttl_s": 3600,
+  "matchmaker": {
+    "url": "wss://squarefighters-matchmaker.onrender.com",
+    "p2p_timeout_ms": 8000
+  },
+  "ice_servers": [
+    { "urls": ["stun:stun.l.google.com:19302", "stun:stun1.l.google.com:19302"] }
+  ],
+  "min_client_version": "0.3.0",
+  "latest_client_version": "0.3.0",
+  "store_urls": { "android": "", "ios": "" },
+  "maintenance": { "active": false, "message": "" },
+  "motd": "",
+  "content": { "manifest_url": null }
+}

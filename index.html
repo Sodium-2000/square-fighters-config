@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square Fighters config</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 46rem; padding: 0 1rem; background: #14161f; color: #e8e8ee; }
+  a { color: #8fd; }
+  pre { background: #0c0d13; padding: 1rem; overflow-x: auto; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>Square Fighters config</h1>
+<p>The game reads <a href="config.json">config.json</a> at startup to find its servers.
+This page only shows what is published right now.</p>
+<pre id="cfg">loading…</pre>
+<script>
+fetch("config.json", { cache: "no-store" })
+  .then((r) => r.json())
+  .then((j) => (document.getElementById("cfg").textContent = JSON.stringify(j, null, 2)))
+  .catch((e) => (document.getElementById("cfg").textContent = "config.json is not valid JSON: " + e));
+</script>
+</body>
+</html>

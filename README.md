@@ -42,14 +42,15 @@ Edit that file to move servers, add TURN or turn on maintenance. Players don't n
 The app's version is `config/version` in `project.godot` (currently 0.3.0).
 Versions are compared number by number, so `0.10.0` is newer than `0.9.0`.
 
-## Publish it with GitHub Pages (one-time setup)
-1. Create a **public** GitHub repo named `square-fighters-config`.
-   It must be public because the game reads it without logging in. Keep secrets out of it.
-2. Copy `config.json`, `index.html` and `.nojekyll` from this folder to the root of that repo, then commit and push.
-3. In the repo, open **Settings → Pages**. Set Source to "Deploy from a branch", choose branch `main` and folder `/ (root)`, then press Save.
-4. After about a minute the config is live at `https://<OWNER>.github.io/square-fighters-config/config.json`.
-5. Put that URL in `GameState.BOOTSTRAP_URL`, replacing the `OWNER` placeholder, and rebuild the app.
-   This is the one change that does need an app update, which is why a domain we own is better (next section).
+## Where it is published (GitHub Pages)
+- **Repo:** the **public** repo `Sodium-2000/square-fighters-config` holds a copy of this folder at its root.
+  It is public because the game reads it without logging in, so keep secrets out of it.
+  The README and `default_config.json` are published too; that is harmless.
+- **Pages setting:** Settings → Pages → "Deploy from a branch", branch `main`, folder `/ (root)`.
+- **Live URL:** `https://sodium-2000.github.io/square-fighters-config/config.json`. That is `GameState.BOOTSTRAP_URL`
+  in the game.
+- **Moving it:** changing that URL is the one change that needs an app update. That is why a domain we own is better
+  (next section).
 
 **Recommended: use our own domain.** Point `config.<our-domain>` at GitHub Pages with a CNAME in Pages settings,
 and use `https://config.<our-domain>/config.json` as `BOOTSTRAP_URL`.
@@ -58,6 +59,7 @@ just by changing DNS. Players don't need an app update.
 
 ## Change servers or settings later
 1. Edit `config.json` in the config repo. Use the GitHub web editor, or edit and push.
+   Keep `config/` in the game repo (`Sodium-2000/fighter-game`) in step, so the next build bundles the same values.
 2. Check that it is valid JSON. The `index.html` page shows an error if it is not.
 3. **Wait for it to reach phones.** GitHub Pages caches files for about 10 minutes. Phones pick up the change
    on their next start, or when they open the Online screen after `config_ttl_s`.

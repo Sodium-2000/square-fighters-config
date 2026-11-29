@@ -37,9 +37,9 @@ Edit that file to move servers, add TURN or turn on maintenance. Players don't n
 | `store_urls.android` / `store_urls.ios` | string | Where the "Update the game" button goes. `""` hides the button |
 | `maintenance.active` / `maintenance.message` | bool / string | Turns internet play off, showing the message |
 | `motd` | string | A one-line message shown in the Online screen (max 300 characters) |
-| `content.manifest_url` | string or null | Reserved for the future live-content system (PLAN.md workstream A). `null` for now |
+| `content.manifest_url` | string or null | Where the live content file is (characters, arenas, campaign levels, Map of the Day). Format: `CONTENT.md` |
 
-The app's version is `config/version` in `project.godot` (currently 0.3.0).
+The app's version is `config/version` in `project.godot` (currently 0.4.0).
 Versions are compared number by number, so `0.10.0` is newer than `0.9.0`.
 
 ## Where it is published (GitHub Pages)

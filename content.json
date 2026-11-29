@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "version": 1,
+  "characters": [],
+  "arenas": [
+    { "id": "rooftop", "name": "Rooftop", "sky": ["#1f2138", "#3d385c"], "far": "#191a2b", "floor": "#332b33", "floor_edge": "#8c8099" },
+    { "id": "sunset", "name": "Sunset Pier", "sky": ["#2b1d3d", "#a8505a", "#f0a05a"], "far": "#3a2340", "floor": "#3b2a2a", "floor_edge": "#e0a070" },
+    { "id": "neon", "name": "Neon Alley", "sky": ["#0b0d1f", "#1d1a45", "#3a1f5c"], "far": "#14123a", "floor": "#1c1730", "floor_edge": "#ff4fd8" },
+    { "id": "dawn", "name": "Dawn Park", "sky": ["#3f6a9e", "#9cc3e0", "#f3dcb5"], "far": "#55708f", "floor": "#3f4a36", "floor_edge": "#a9c48a" }
+  ],
+  "levels": [
+    {
+      "id": "c1_1", "name": "First Steps", "description": "Learn the ropes: jump the gap, climb the step, beat three sleepy squares.",
+      "width": 4400, "spawn_x": 140, "goal_x": 4250, "par_time_s": 55,
+      "ground": [[0, 1500], [1680, 2700], [2700, 3100, 520], [3100, 4400]],
+      "platforms": [[1950, 470, 220]],
+      "enemies": [
+        { "x": 1150, "char": "dash", "difficulty": "easy", "hp": 0.5 },
+        { "x": 2350, "char": "zap", "difficulty": "easy", "hp": 0.5 },
+        { "x": 3500, "char": "brick", "difficulty": "easy", "hp": 0.6 }
+      ],
+      "pickups": [{ "x": 2900, "y": 480, "type": "heal", "amount": 30 }],
+      "checkpoints": [1800, 3200],
+      "theme": { "sky_top": "#1f2138", "sky_bottom": "#4a3d63", "far": "#191a2b", "ground": "#3a3040", "ground_top": "#9a8cb0", "platform": "#6a5a80" }
+    },
+    {
+      "id": "c1_2", "name": "Gaps and Gangs", "description": "Wider gaps, more company.",
+      "width": 5800, "spawn_x": 140, "goal_x": 5650, "par_time_s": 85,
+      "ground": [[0, 1200], [1390, 2200], [2380, 2900], [2900, 3400, 520], [3590, 4400, 520], [4400, 5800]],
+      "platforms": [[4600, 470, 200]],
+      "enemies": [
+        { "x": 850, "char": "dash", "difficulty": "easy", "hp": 0.6 },
+        { "x": 1700, "char": "zap", "difficulty": "normal", "hp": 0.6 },
+        { "x": 2000, "char": "dash", "difficulty": "easy", "hp": 0.5 },
+        { "x": 3150, "char": "brick", "difficulty": "normal", "hp": 0.7 },
+        { "x": 4000, "char": "zap", "difficulty": "normal", "hp": 0.7 },
+        { "x": 4900, "char": "dash", "difficulty": "normal", "hp": 0.7 }
+      ],
+      "pickups": [{ "x": 2650, "y": 560, "type": "heal", "amount": 30 }, { "x": 4700, "y": 430, "type": "heal", "amount": 30 }],
+      "checkpoints": [1450, 3000, 4500],
+      "theme": { "sky_top": "#1c2240", "sky_bottom": "#5a4a70", "far": "#181c33", "ground": "#38303f", "ground_top": "#a090b8", "platform": "#6a5a80" }
+    },
+    {
+      "id": "c1_3", "name": "Guardian of the Roof", "description": "The roof boss blocks the exit. Beat it to open the gate.",
+      "width": 5400, "spawn_x": 140, "goal_x": 5250, "par_time_s": 110,
+      "ground": [[0, 1400], [1590, 2500], [2500, 3100, 520], [3280, 4000, 520], [4000, 5400]],
+      "platforms": [[1300, 480, 200], [3050, 420, 180]],
+      "enemies": [
+        { "x": 1000, "char": "zap", "difficulty": "normal", "hp": 0.7 },
+        { "x": 1900, "char": "dash", "difficulty": "normal", "hp": 0.7 },
+        { "x": 2300, "char": "brick", "difficulty": "normal", "hp": 0.7 },
+        { "x": 2800, "char": "zap", "difficulty": "normal", "hp": 0.7 },
+        { "x": 3600, "char": "dash", "difficulty": "hard", "hp": 0.6 }
+      ],
+      "boss": { "x": 4800, "char": "brick", "difficulty": "hard", "hp": 1.3, "name": "ROOF BOSS", "aggro": 900 },
+      "pickups": [{ "x": 3900, "y": 480, "type": "heal", "amount": 40 }],
+      "checkpoints": [1650, 3350],
+      "theme": { "sky_top": "#2a1a33", "sky_bottom": "#7a4a5a", "far": "#20152a", "ground": "#3e2c38", "ground_top": "#c08aa0", "platform": "#7a5068" }
+    },
+    {
+      "id": "c2_1", "name": "Market Run", "description": "Stalls, steps and a crowd that doesn't like you.",
+      "width": 6200, "spawn_x": 140, "goal_x": 6050, "par_time_s": 120,
+      "ground": [[0, 900], [900, 1600, 520], [1600, 2300, 440], [2480, 3000, 440], [3000, 3600, 520], [3600, 4300], [4490, 5200], [5200, 6200, 520]],
+      "platforms": [[2300, 330, 180]],
+      "enemies": [
+        { "x": 1200, "char": "zap", "difficulty": "normal", "hp": 0.7 },
+        { "x": 1900, "char": "dash", "difficulty": "normal", "hp": 0.7 },
+        { "x": 2700, "char": "brick", "difficulty": "normal", "hp": 0.8 },
+        { "x": 3300, "char": "zap", "difficulty": "hard", "hp": 0.6 },
+        { "x": 3900, "char": "dash", "difficulty": "normal", "hp": 0.8 },
+        { "x": 4800, "char": "brick", "difficulty": "normal", "hp": 0.8 },
+        { "x": 5600, "char": "zap", "difficulty": "hard", "hp": 0.7 }
+      ],
+      "pickups": [{ "x": 3300, "y": 480, "type": "heal", "amount": 30 }, { "x": 5000, "y": 560, "type": "heal", "amount": 30 }],
+      "checkpoints": [1650, 3050, 4550],
+      "theme": { "sky_top": "#0e1630", "sky_bottom": "#283a6a", "far": "#101a36", "ground": "#2a2a3a", "ground_top": "#f0b050", "platform": "#7a6040" }
+    },
+    {
+      "id": "c2_2", "name": "Night Boss", "description": "A fast boss guards the last gate of the market.",
+      "width": 5000, "spawn_x": 140, "goal_x": 4850, "par_time_s": 120,
+      "ground": [[0, 1800], [1990, 3300], [3300, 3700, 520], [3700, 5000]],
+      "platforms": [[800, 470, 240], [2400, 460, 200]],
+      "enemies": [
+        { "x": 1200, "char": "brick", "difficulty": "normal", "hp": 0.8 },
+        { "x": 1500, "char": "zap", "difficulty": "normal", "hp": 0.8 },
+        { "x": 2600, "char": "dash", "difficulty": "hard", "hp": 0.7 },
+        { "x": 3000, "char": "zap", "difficulty": "hard", "hp": 0.7 },
+        { "x": 3500, "char": "brick", "difficulty": "hard", "hp": 0.8 }
+      ],
+      "boss": { "x": 4500, "char": "dash", "difficulty": "hard", "hp": 1.6, "name": "NIGHT BOSS", "aggro": 900 },
+      "pickups": [{ "x": 3450, "y": 480, "type": "heal", "amount": 40 }, { "x": 2500, "y": 420, "type": "heal", "amount": 25 }],
+      "checkpoints": [2050, 3750],
+      "theme": { "sky_top": "#090a18", "sky_bottom": "#2a1840", "far": "#120d24", "ground": "#241c30", "ground_top": "#ff6fb0", "platform": "#5a3a6a" }
+    },
+    {
+      "id": "d_sprint", "name": "Sprint", "description": "Few enemies, many gaps. Go fast.",
+      "width": 5000, "spawn_x": 140, "goal_x": 4850, "par_time_s": 40,
+      "ground": [[0, 800], [980, 1700], [1880, 2500], [2680, 3300], [3480, 4100], [4280, 5000]],
+      "platforms": [],
+      "enemies": [
+        { "x": 2000, "char": "dash", "difficulty": "easy", "hp": 0.4 },
+        { "x": 3600, "char": "dash", "difficulty": "easy", "hp": 0.4 }
+      ],
+      "pickups": [],
+      "checkpoints": [1900, 3500],
+      "theme": { "sky_top": "#3f6a9e", "sky_bottom": "#f3dcb5", "far": "#55708f", "ground": "#3f4a36", "ground_top": "#a9c48a", "platform": "#6a7a50" }
+    },
+    {
+      "id": "d_brawl", "name": "Brawl Alley", "description": "One long street, a lot of fighting.",
+      "width": 4200, "spawn_x": 140, "goal_x": 4050, "par_time_s": 120,
+      "ground": [[0, 4200]],
+      "platforms": [[1600, 470, 260], [2900, 470, 260]],
+      "enemies": [
+        { "x": 700, "char": "dash", "difficulty": "easy", "hp": 0.5 },
+        { "x": 1000, "char": "zap", "difficulty": "easy", "hp": 0.5 },
+        { "x": 1500, "char": "brick", "difficulty": "normal", "hp": 0.6 },
+        { "x": 1900, "char": "dash", "difficulty": "normal", "hp": 0.6 },
+        { "x": 2400, "char": "zap", "difficulty": "normal", "hp": 0.6 },
+        { "x": 2800, "char": "brick", "difficulty": "normal", "hp": 0.6 },
+        { "x": 3200, "char": "dash", "difficulty": "hard", "hp": 0.5 }
+      ],
+      "boss": { "x": 3700, "char": "zap", "difficulty": "hard", "hp": 1.0, "name": "ALLEY BOSS" },
+      "pickups": [{ "x": 1700, "y": 430, "type": "heal", "amount": 30 }, { "x": 3000, "y": 430, "type": "heal", "amount": 30 }],
+      "checkpoints": [1300, 2600],
+      "theme": { "sky_top": "#0b0d1f", "sky_bottom": "#3a1f5c", "far": "#14123a", "ground": "#1c1730", "ground_top": "#ff4fd8", "platform": "#4a2a6a" }
+    },
+    {
+      "id": "d_heights", "name": "Heights", "description": "Climb up, climb down, don't look down.",
+      "width": 4600, "spawn_x": 140, "goal_x": 4450, "par_time_s": 70,
+      "ground": [[0, 900], [900, 1500, 520], [1500, 2100, 440], [2100, 2700, 520], [2880, 3500, 520], [3500, 4600]],
+      "platforms": [[1700, 330, 200]],
+      "enemies": [
+        { "x": 1200, "char": "zap", "difficulty": "normal", "hp": 0.6 },
+        { "x": 1800, "char": "brick", "difficulty": "normal", "hp": 0.6 },
+        { "x": 3000, "char": "dash", "difficulty": "normal", "hp": 0.6 },
+        { "x": 3900, "char": "zap", "difficulty": "normal", "hp": 0.7 }
+      ],
+      "pickups": [{ "x": 1800, "y": 290, "type": "heal", "amount": 30 }],
+      "checkpoints": [1500, 2900],
+      "theme": { "sky_top": "#2b1d3d", "sky_bottom": "#f0a05a", "far": "#3a2340", "ground": "#3b2a2a", "ground_top": "#e0a070", "platform": "#8a5a40" }
+    }
+  ],
+  "campaign": [
+    { "id": "ch1", "name": "Chapter 1: Rooftops", "levels": ["c1_1", "c1_2", "c1_3"] },
+    { "id": "ch2", "name": "Chapter 2: Night Market", "levels": ["c2_1", "c2_2"] }
+  ],
+  "daily": {
+    "epoch": "2026-12-01",
+    "levels": ["d_sprint", "d_brawl", "d_heights"],
+    "schedule": {}
+  }
+}

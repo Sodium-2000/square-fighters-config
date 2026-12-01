@@ -51,6 +51,9 @@ New maps, balance changes and new (data-only) characters ship **without an app u
     `walk_speed`, `back_speed_mult`, `jump_velocity`, `gravity`, `air_jumps`, `weight`.
   - `attack_*`.
   - `special_type` (`"slam"` / `"dash"` / `"projectile"`), `special_*`, `projectile_size`.
+  - `moves` (v0.7): `{"sweep": {...}, "smash": {...}, "air_poke": {...}, "air_smash": {...}, "poke": {...}}`, each
+    with optional `name`, `anim`, `damage`, `range`, `height`, `y`, `startup`, `active`, `recovery`, `knockback`,
+    `hitstun`, `lift`. A missing move or key uses the basic attack. A v0.6 `combo` array is read as sweep + smash.
 - **Built-in id** (`brick`, `dash`, `zap`): only the fields you give are changed, so this is a balance patch.
   Example: `{ "id": "brick", "max_health": 150 }`.
 - **New id:** a new fighter with the placeholder look; missing fields use defaults.

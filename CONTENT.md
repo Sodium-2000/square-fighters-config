@@ -53,7 +53,7 @@ New maps, balance changes and new (data-only) characters ship **without an app u
   - `special_type` (`"slam"` / `"dash"` / `"projectile"`), `special_*`, `projectile_size`.
   - `moves` (v0.7): `{"sweep": {...}, "smash": {...}, "air_poke": {...}, "air_smash": {...}, "poke": {...}}`, each
     with optional `name`, `anim`, `damage`, `range`, `height`, `y`, `startup`, `active`, `recovery`, `knockback`,
-    `hitstun`, `lift`. A missing move or key uses the basic attack. A v0.6 `combo` array is read as sweep + smash.
+    `hitstun`, `lift`, `lunge` (v0.10: px charged forward during the strike). A missing move or key uses the basic attack. A v0.6 `combo` array is read as sweep + smash.
     `"dodge"` (v0.9) gives the character a backward roll (double-tap away or DODGE), with optional `name`, `anim`,
     `startup`, `active` (invulnerable frames), `recovery`, `distance` (px) and `cooldown` (frames).
 - **Built-in id** (`brick`, `dash`, `zap`): only the fields you give are changed, so this is a balance patch.

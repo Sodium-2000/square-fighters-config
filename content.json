@@ -1,12 +1,11 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "characters": [],
   "arenas": [
-    { "id": "rooftop", "name": "Rooftop", "sky": ["#1f2138", "#3d385c"], "far": "#191a2b", "floor": "#332b33", "floor_edge": "#8c8099" },
-    { "id": "sunset", "name": "Sunset Pier", "sky": ["#2b1d3d", "#a8505a", "#f0a05a"], "far": "#3a2340", "floor": "#3b2a2a", "floor_edge": "#e0a070" },
-    { "id": "neon", "name": "Neon Alley", "sky": ["#0b0d1f", "#1d1a45", "#3a1f5c"], "far": "#14123a", "floor": "#1c1730", "floor_edge": "#ff4fd8" },
-    { "id": "dawn", "name": "Dawn Park", "sky": ["#3f6a9e", "#9cc3e0", "#f3dcb5"], "far": "#55708f", "floor": "#3f4a36", "floor_edge": "#a9c48a" }
+    { "id": "souq", "name": "Souq Al-Mubarakiya", "sky": ["#733211", "#d98a4e"], "far": "#a0623a", "floor": "#d28b72", "floor_edge": "#f0b45a" },
+    { "id": "beach", "name": "Kuwait Beach", "sky": ["#1d85d9", "#7cc8f0"], "far": "#1fb5b5", "floor": "#fbbd62", "floor_edge": "#ffe6a8" },
+    { "id": "park", "name": "Al-Shaheed Park", "sky": ["#2a8ab4", "#8fd0f0"], "far": "#4f9a3a", "floor": "#dcae9a", "floor_edge": "#f2b441" }
   ],
   "levels": [
     {
